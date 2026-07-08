@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWS Static Website</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background: linear-gradient(135deg,#0073e6,#00c6ff);
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+
+        .container{
+            background:white;
+            padding:40px;
+            border-radius:15px;
+            text-align:center;
+            box-shadow:0 10px 20px rgba(0,0,0,0.2);
+            width:400px;
+        }
+
+        h1{
+            color:#0073e6;
+            margin-bottom:20px;
+        }
+
+        p{
+            color:#555;
+            margin-bottom:20px;
+            line-height:1.6;
+        }
+
+        button{
+            background:#0073e6;
+            color:white;
+            border:none;
+            padding:12px 25px;
+            border-radius:8px;
+            cursor:pointer;
+            font-size:16px;
+        }
+
+        button:hover{
+            background:#005bb5;
+        }
+
+        footer{
+            margin-top:25px;
+            color:gray;
+            font-size:14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Welcome to AWS</h1>
+
+    <p>
+        Congratulations! 🎉<br>
+        Your Static Website Hosting is working successfully.
+    </p>
+
+    <button onclick="showMessage()">
+        Click Me
+    </button>
+
+    <footer>
+        Hosted on AWS S3 Static Website Hosting
+    </footer>
+</div>
+
+<script>
+function showMessage(){
+    alert("Hello! Your AWS Static Website is running successfully.");
+}
+</script>
+
+</body>
+</html>
